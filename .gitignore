@@ -1,0 +1,22 @@
+# Xcode build output
+build/
+.build/
+DerivedData/
+
+# Xcode user-specific
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods (in case added later)
+Pods/
+
+# OS
+.DS_Store
